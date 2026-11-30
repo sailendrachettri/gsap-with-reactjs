@@ -5,6 +5,7 @@ import ZoomThroughCenter from "./components/zoom-through-center/ZoomThroughCente
 import FadeUp from "./components/fade-up/FadeUp"
 import ScaleOnView from "./components/scale-on-view/ScaleOnView"
 import LoadingUpDown from "./components/loading-up-down/LoadingUpDown"
+import FadeUpCards from "./components/fade-up-cards/FadeUpCards"
 
 function App() {
 
@@ -13,7 +14,8 @@ function App() {
      {/* <BasicPart1 /> */}
      {/* <FadeUp /> */}
      {/* <ScaleOnView /> */}
-     <LoadingUpDown />
+     {/* <LoadingUpDown /> */}
+     <FadeUpCards />
     </div>
   )
 }
