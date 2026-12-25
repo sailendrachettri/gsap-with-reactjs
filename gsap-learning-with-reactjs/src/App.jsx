@@ -15,7 +15,8 @@ function App() {
      {/* <FadeUp /> */}
      {/* <ScaleOnView /> */}
      {/* <LoadingUpDown /> */}
-     <FadeUpCards />
+     {/* <FadeUpCards /> */}
+     <ZoomThroughCenter />
     </div>
   )
 }
