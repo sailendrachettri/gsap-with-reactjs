@@ -7,6 +7,7 @@ import ScaleOnView from "./components/scale-on-view/ScaleOnView"
 import LoadingUpDown from "./components/loading-up-down/LoadingUpDown"
 import FadeUpCards from "./components/fade-up-cards/FadeUpCards"
 import HorizontalScrollCards from "./components/horizontal-scroll-cards/HorizontalScrollCards"
+import SplitOpenCurtian from "./components/split-open-curtian/SplitOpenCurtian"
 
 function App() {
 
@@ -18,7 +19,8 @@ function App() {
      {/* <LoadingUpDown /> */}
      {/* <FadeUpCards /> */}
      {/* <ZoomThroughCenter /> */}
-     <HorizontalScrollCards />
+     {/* <HorizontalScrollCards /> */}
+     <SplitOpenCurtian />
     </div>
   )
 }
