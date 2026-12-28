@@ -9,6 +9,7 @@ import FadeUpCards from "./components/fade-up-cards/FadeUpCards"
 import HorizontalScrollCards from "./components/horizontal-scroll-cards/HorizontalScrollCards"
 import SplitOpenCurtian from "./components/split-open-curtian/SplitOpenCurtian"
 import Marquee from "./components/marquee/Marquee"
+import MovingDownwards from "./components/moving-downards/MovingDownwards"
 
 function App() {
 
@@ -22,7 +23,8 @@ function App() {
      {/* <ZoomThroughCenter /> */}
      {/* <HorizontalScrollCards /> */}
      {/* <SplitOpenCurtian /> */}
-     <Marquee />
+     {/* <Marquee /> */}
+     <MovingDownwards />
     </div>
   )
 }
