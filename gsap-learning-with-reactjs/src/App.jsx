@@ -10,6 +10,7 @@ import HorizontalScrollCards from "./components/horizontal-scroll-cards/Horizont
 import SplitOpenCurtian from "./components/split-open-curtian/SplitOpenCurtian"
 import Marquee from "./components/marquee/Marquee"
 import MovingDownwards from "./components/moving-downards/MovingDownwards"
+import ZoomDownAndZoomOut from "./components/zoom-down-zoom-out/ZoomDownAndZoomOut"
 
 function App() {
 
@@ -24,7 +25,8 @@ function App() {
      {/* <HorizontalScrollCards /> */}
      {/* <SplitOpenCurtian /> */}
      {/* <Marquee /> */}
-     <MovingDownwards />
+     {/* <MovingDownwards /> */}
+     <ZoomDownAndZoomOut />
     </div>
   )
 }
