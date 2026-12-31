@@ -11,6 +11,7 @@ import Home from "./components/home/Home";
 import ScaleupEffect from "./components/all-text-effects/ScaleupEffect";
 import Rotate90Degree from "./components/all-text-effects/Rotate90Degree";
 import SlideFromLeft from "./components/all-text-effects/SlideFromLeft";
+import StaggeredLetters from "./components/all-text-effects/StaggeredLetters";
 
 function App() {
   return (
@@ -23,7 +24,8 @@ function App() {
       <Route path="/text-animation/fade-in-effect" element={<FadeInEffect />} />
       <Route path="/text-animation/scale-up-effect" element={<ScaleupEffect />} />
       <Route path="/text-animation/rotate-90-degree-effect" element={<Rotate90Degree />} />
-      <Route path="/text-animation/slide-from-effect" element={<SlideFromLeft />} />
+      <Route path="/text-animation/slide-from-left-effect" element={<SlideFromLeft />} />
+      <Route path="/text-animation/staggered-letters-effect" element={<StaggeredLetters />} />
     </Routes>
   );
 }
