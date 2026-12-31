@@ -8,6 +8,7 @@ import Marquee from "./components/marquee/Marquee";
 import ZoomDownAndZoomOut from "./components/zoom-down-zoom-out/ZoomDownAndZoomOut";
 import FadeInEffect from "./components/all-text-effects/FadeInEffect";
 import Home from "./components/home/Home";
+import ScaleupEffect from "./components/all-text-effects/ScaleupEffect";
 
 function App() {
   return (
@@ -17,7 +18,8 @@ function App() {
       <Route path="/split-open-curtain" element={<SplitOpenCurtian />} />
       <Route path="/marquee" element={<Marquee />} />
       <Route path="/zoom-down-zoom-out" element={<ZoomDownAndZoomOut />} />
-      <Route path="/fade-in-effect" element={<FadeInEffect />} />
+      <Route path="/text-animation/fade-in-effect" element={<FadeInEffect />} />
+      <Route path="/text-animation/scale-up-effect" element={<ScaleupEffect />} />
     </Routes>
   );
 }
