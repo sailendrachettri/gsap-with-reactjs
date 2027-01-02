@@ -23,7 +23,7 @@ const LargeHeading = ({ heading, subHeading, className = "" }) => {
       </h2>
 
       {subHeading && (
-        <p className="max-w-2xl text-sm leading-relaxed text-slate-600 italic sm:text-base lg:text-lg">
+        <p className="max-w-2xl text-sm leading-relaxed text-faded italic sm:text-base lg:text-lg">
           {subHeading}
         </p>
       )}

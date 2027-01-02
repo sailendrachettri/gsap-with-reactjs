@@ -2,6 +2,7 @@ import { gsapOfficialDocUrl } from "../constants";
 import { FiExternalLink } from "react-icons/fi";
 import { IoIosArrowDropright } from "react-icons/io";
 import DesktopNavbar from "../navbars/DesktopNavbar";
+import HomeScrollDown from "./scroll-component/HomeScrollDown";
 
 const Home = () => {
   return (
@@ -25,7 +26,7 @@ const Home = () => {
           </h1>
         </div>
 
-        <p className="mt-7 max-w-2xl text-sm sm:text-base lg:text-lg leading-relaxed text-slate-600">
+        <p className="mt-7 max-w-2xl text-sm sm:text-base lg:text-lg leading-relaxed text-faded">
           Bring your interfaces to life with beautifully crafted, ready-to-use
           GSAP animations. Explore interactive text effects, image transitions,
           animated cards, and creative components built for React projects.
@@ -55,6 +56,10 @@ const Home = () => {
             <FiExternalLink className="inline ps-1" size={22} />
           </button>
         </div>
+      </div>
+
+      <div className="absolute left-[47%] bottom-10">
+        <HomeScrollDown />
       </div>
     </div>
   );

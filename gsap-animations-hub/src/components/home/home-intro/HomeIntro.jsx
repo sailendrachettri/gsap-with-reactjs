@@ -40,7 +40,7 @@ const HomeIntro = () => {
           animation effects, and practical resources to build smooth, engaging,
           and interactive web experiences with ease.
         </span>
-        <div className="text-sm absolute right-0 bottom-0 text-slate-600 italic">
+        <div className="text-sm absolute right-0 bottom-0 text-faded italic">
           <span>~</span> <span>{projectName}</span>
         </div>
       </div>
