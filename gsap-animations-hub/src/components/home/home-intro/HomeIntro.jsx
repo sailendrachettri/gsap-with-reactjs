@@ -16,10 +16,10 @@ const HomeIntro = () => {
         textSplit.words,
         {
           color: "#FFFFFF",
-          stagger: 0.1,
+          stagger: 0.03,
           scrollTrigger: {
             trigger: section.current,
-            start: "top 90%",
+            start: "top bottom",
             scrub: true,
           },
         },
