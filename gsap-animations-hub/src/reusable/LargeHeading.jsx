@@ -8,7 +8,7 @@ const LargeHeading = ({ heading, subHeading, className = "" }) => {
   }, [heading]);
 
   return (
-    <div className="flex flex-col items-center gap-3 text-center pb-10">
+    <div className="flex flex-col items-center gap-3 text-center pb-5">
       <h2
         className={`text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl ${className}`}
       >
