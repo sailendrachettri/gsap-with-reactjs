@@ -28,9 +28,12 @@ export default function App() {
   );
 
   return (
-    <div ref={container}>
-      <div className="box" />
-    </div>
+  <div
+  ref={container}
+  className="flex items-center justify-center min-h-[400px] w-full"
+>
+  <div className="box" />
+</div>
   );
 }
 `;
@@ -200,7 +203,7 @@ const HomePlayGround = () => {
 
     // Ctrl + Enter (Cmd + Enter on Mac) also runs the code
     editor.addCommand(monaco.KeyMod.CtrlCmd | monaco.KeyCode.Enter, () =>
-      runCode(editor.getValue())
+      runCode(editor.getValue()),
     );
   };
 
@@ -217,9 +220,23 @@ const HomePlayGround = () => {
           <div className="flex items-center justify-between p-4 border-b border-white/10">
             <span className="text-white font-semibold">App.jsx</span>
 
-            <button type="button" onClick={handleReset} className="text-sm text-primary cursor-pointer">
-              Reset
-            </button>
+            <div className="flex flex-row gap-x-5 flex-nowrap">
+              <button
+                type="button"
+                onClick={handleReset}
+                className="text-sm text-primary cursor-pointer"
+              >
+                Reset
+              </button>
+              <button
+                type="button"
+                onClick={handleRun}
+                disabled={loading}
+                className={`${loading ? "cursor-not-allowed bg-faded/50 text-faded" : "bg-primary text-white cursor-pointer"} px-5 py-2 rounded-md font-semibold min-w-16`}
+              >
+                {loading ? "Running..." : "Run Animation"}
+              </button>
+            </div>
           </div>
 
           <Editor
@@ -240,17 +257,6 @@ const HomePlayGround = () => {
               scrollBeyondLastLine: false,
             }}
           />
-
-          <div className="p-3 border-t border-white/10">
-            <button
-              type="button"
-              onClick={handleRun}
-              disabled={loading}
-              className={`${loading ? 'cursor-not-allowed bg-faded/50 text-faded' : 'bg-primary text-white cursor-pointer'} px-5 py-2 rounded-md font-semibold`}
-            >
-              {loading ? "Running..." : "Run Animation"}
-            </button>
-          </div>
         </div>
 
         {/* PREVIEW */}
@@ -259,15 +265,17 @@ const HomePlayGround = () => {
             <span className="text-white font-semibold">Live Preview</span>
           </div>
 
-          <div className="relative h-[400px] bg-white">
-            <iframe
-              key={preview.id}
-              ref={iframeRef}
-              title="React Preview"
-              sandbox="allow-scripts"
-              srcDoc={buildPreview(preview.code)}
-              className="w-full h-full"
-            />
+          <div className="relative bg-slate-100 min-h-full">
+            <div className="relative bg-slate-100 h-[400px]">
+              <iframe
+                key={preview.id}
+                ref={iframeRef}
+                title="React Preview"
+                sandbox="allow-scripts"
+                srcDoc={buildPreview(preview.code)}
+                className="w-full h-full border-0"
+              />
+            </div>
 
             {loading && (
               <div
@@ -275,7 +283,9 @@ const HomePlayGround = () => {
                 className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-white"
               >
                 <div className="w-10 h-10 rounded-full border-4 border-gray-200 border-t-primary animate-spin" />
-                <span className="text-sm text-gray-600">Loading preview...</span>
+                <span className="text-sm text-gray-600">
+                  Loading preview...
+                </span>
               </div>
             )}
           </div>

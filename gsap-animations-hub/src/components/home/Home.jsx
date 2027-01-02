@@ -40,7 +40,7 @@ const Home = () => {
                 behavior: "smooth",
               })
             }
-            className="group flex items-center gap-3 rounded-full bg-primary px-7 py-3.5 font-semibold text-dark cursor-pointer hover:bg-primary/90"
+            className="group flex items-center gap-3 rounded-full bg-primary px-7 py-3.5 font-semibold text-white cursor-pointer hover:bg-primary/90"
           >
             Browse Effects
             <span className="transition-transform duration-300 group-hover:translate-x-1">
