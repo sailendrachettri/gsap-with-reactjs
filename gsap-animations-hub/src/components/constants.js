@@ -1,0 +1,1 @@
+export const gsapOfficialDocUrl = "https://gsap.com/"
