@@ -32,7 +32,7 @@ const Home = () => {
         </p>
 
         {/* CTA Buttons */}
-        <div className="mt-9 flex flex-col sm:flex-row items-center gap-4">
+        <div className="mt-16 flex flex-col sm:flex-row items-center gap-4">
           <button
             onClick={() =>
               document.getElementById("effects")?.scrollIntoView({

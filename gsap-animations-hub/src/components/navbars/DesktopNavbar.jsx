@@ -2,7 +2,7 @@ import { IoSearchOutline } from "react-icons/io5";
 
 const DesktopNavbar = () => {
   return (
-    <nav className="fixed top-8 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-6xl rounded-full border border-primary/50 bg-dark/85 backdrop-blur-xl px-5 py-3 shadow-xl">
+    <nav className="absolute top-8 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-6xl rounded-full border border-primary/50 bg-dark/85 backdrop-blur-xl px-5 py-3 shadow-xl">
       <div className="flex items-center justify-between gap-6">
         {/* Brand */}
         <div className="font-bold tracking-tight whitespace-nowrap text-lg lg:text-3xl">

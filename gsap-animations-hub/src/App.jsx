@@ -7,16 +7,16 @@ import SplitOpenCurtian from "./components/split-open-curtian/SplitOpenCurtian";
 import Marquee from "./components/marquee/Marquee";
 import ZoomDownAndZoomOut from "./components/zoom-down-zoom-out/ZoomDownAndZoomOut";
 import FadeInEffect from "./components/all-text-effects/FadeInEffect";
-import Home from "./components/home/Home";
 import ScaleupEffect from "./components/all-text-effects/ScaleupEffect";
 import Rotate90Degree from "./components/all-text-effects/Rotate90Degree";
 import SlideFromLeft from "./components/all-text-effects/SlideFromLeft";
 import StaggeredLetters from "./components/all-text-effects/StaggeredLetters";
+import HomeMain from "./components/home/HomeMain";
 
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<Home />} />
+      <Route path="/" element={<HomeMain />} />
       <Route path="/horizontal-scroll" element={<HorizontalScrollCards />} />
       <Route path="/split-open-curtain" element={<SplitOpenCurtian />} />
       <Route path="/marquee" element={<Marquee />} />
